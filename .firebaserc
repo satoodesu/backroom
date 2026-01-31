@@ -1,0 +1,14 @@
+{
+  "projects": {
+    "default": "backrooms-tcg-deckbuilder"
+  },
+  "targets": {
+    "backrooms-tcg-deckbuilder": {
+      "hosting": {
+        "backrooms-tcg-deckbuilder": [
+          "backrooms-tcg-deckbuilder"
+        ]
+      }
+    }
+  }
+}
